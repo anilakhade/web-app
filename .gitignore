@@ -1,0 +1,24 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.sqlite3
+
+# Env
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Instrument file (big)
+backend/core/instruments.csv
+
+# Token
+backend/core/token_store.json
